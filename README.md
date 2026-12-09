@@ -29,9 +29,10 @@ opens part two, and the closing slide restates who presented which sections.
 
 | | |
 |---|---|
-| **GitHub repository** | https://github.com/vistula-team-project-73200/presentation-postgresql-sql-persistence-java |
-| **YouTube recording** | `TO BE ADDED AFTER RECORDING - replace this line with the unlisted video URL` |
+| **GitHub repository** | https://github.com/vistula-team-project-73549/presentation-postgresql-sql-persistence-java |
+| **YouTube recording** | https://youtu.be/z0weq9pv2IM |
 | **PowerPoint (editable, with speaker notes)** | [presentation.pptx](presentation.pptx) |
+| **PDF copy of the slides** | [presentation.pdf](presentation.pdf) |
 | **Speaker notes as text** | [doc/speaker-notes.md](doc/speaker-notes.md) |
 | **Worked SQL example** | [doc/schema.sql](doc/schema.sql) |
 
@@ -161,13 +162,14 @@ The file was checked against the PostgreSQL grammar with
 presentation-postgresql-sql-persistence-java/
 ├── README.md                 this file
 ├── presentation.pptx         53 slides, editable, full speaker notes on every slide
+├── presentation.pdf          the same 53 slides as PDF, for reading without PowerPoint
 └── doc/
     ├── speaker-notes.md      the same narration as text, with timestamps
     └── schema.sql            every SQL example from the deck, runnable
 ```
 
-A PDF copy is optional under the repository guide and is not included; the `.pptx` is the
-editable source and exports to PDF directly from PowerPoint.
+The `.pptx` is the editable source and carries the speaker notes; the `.pdf` is a copy of the
+slides only, for anyone who would rather not open PowerPoint.
 
 ---
 
